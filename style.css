@@ -1,0 +1,31 @@
+/* =========================
+   RESET / BASE STYLES
+========================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* =========================
+   CONTAINER (RESPONSIVE TO FONT SIZE)
+========================= */
+.container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(15em, 1fr)); /* Adjusts columns based on font size */
+    gap: 20px;
+    padding: 20px;
+}
+
+/* =========================
+   CARD STYLING
+========================= */
+.card {
+    background: #3498db;
+    color: white;
+    padding: 40px;
+    text-align: center;
+    border-radius: 10px;
+    font-size: 18px;
+}
